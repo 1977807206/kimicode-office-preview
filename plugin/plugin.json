@@ -1,0 +1,22 @@
+{
+  "id": "local.office-preview",
+  "name": "Office 文件预览",
+  "version": "1.0.0",
+  "minCoreVersion": "0.2.30",
+  "apiVersion": 2,
+  "description": "在右侧面板直接预览 Word、PPT（高保真分页渲染）和 Excel（样式表格、原生图表与嵌入图片），支持随核心启动静默预热 Word、文件修改自动刷新。",
+  "author": "Simeng",
+  "license": "MIT",
+  "hostVersions": ["1.*"],
+  "entry": {
+    "renderer": "renderer.js"
+  },
+  "capabilities": [
+    "ui:entry",
+    "ui:right-panel",
+    "ui:message",
+    "net:127.0.0.1",
+    "storage",
+    "attachments"
+  ]
+}
